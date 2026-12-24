@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel",
+  "description": "Zero-config ephemeral micro-sandbox daemon for executing untrusted Python and Bash agent code in under 50ms with strict namespace, capability, CPU, memory, and syscall budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
